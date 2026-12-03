@@ -239,6 +239,7 @@ h1 {
 }
 .pub-list li:target { background: var(--hl-soft); box-shadow: -12px 0 0 var(--hl-soft), 12px 0 0 var(--hl-soft); }
 .pub-award { display: block; margin-top: 6px; font-size: 16px; }
+.pub-press { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
 .pub-list .year { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 16px; padding-top: 2px; }
 .pub-text a, .pub-title { font-weight: 400; text-decoration: none; }
 .pub-text a:hover { text-decoration: underline; text-decoration-color: var(--ink); text-decoration-thickness: 1px; }
