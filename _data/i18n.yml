@@ -5,7 +5,7 @@ nb:
   switch_label: English
   switch_short: "EN"
   meta_description: >-
-    Joel W. Berge (Joel Berge) er førsteamanuensis i bedriftsøkonomi ved NHH. Han forsker på etikk og lønnsomhet,
+    Joel W. Berge (Joel Berge) er førsteamanuensis i bedriftsøkonomi ved NHH. Han forsker på dømmekraft i organisasjoner,
     holder foredrag om KI, tillit og etikk, og er programleder for podkasten Lederskap.
   nav:
     about: Om
@@ -16,9 +16,9 @@ nb:
     cv: CV
     contact: Kontakt
   intro: >-
-    Jeg forsker på skjæringspunktet mellom <mark>etikk og lønnsomhet</mark>. Med eksperimenter studerer jeg
-    hvordan mennesker og organisasjoner håndterer etiske avveininger, og hvordan verdier, normer og regulering
-    påvirker beslutninger.
+    Jeg forsker på <mark>dømmekraft</mark> i organisasjoner: hva som påvirker hvordan vi tar beslutninger.
+    Jeg skiller mellom faglig, etisk og strategisk dømmekraft, og bruker blant annet eksperimenter for å forstå
+    hvordan mennesker og organisasjoner håndterer avveininger mellom etikk og lønnsomhet.
   intro_2: >-
     Jeg holder også foredrag og workshops for næringslivet, og er programleder for Lederskap, NHHs podkast om ledelse.
   cta_book: Book et foredrag
@@ -92,7 +92,7 @@ en:
   switch_short: "NO"
   meta_description: >-
     Joel W. Berge (Joel Berge) is Associate Professor of Business Economics at NHH Norwegian School of Economics. He studies
-    ethics and profitability, speaks on AI, trust and ethics, and co-hosts the podcast Lederskap.
+    judgment in organisations, speaks on AI, trust and ethics, and co-hosts the podcast Lederskap.
   nav:
     about: About
     talks: Talks
@@ -102,8 +102,9 @@ en:
     cv: CV
     contact: Contact
   intro: >-
-    My research sits where <mark>ethics and profitability</mark> meet. Using experiments, I study how people
-    and organisations handle ethical trade-offs, and how values, social norms and regulation shape their decisions.
+    I study <mark>judgment</mark> in organisations: what shapes how we make decisions. I distinguish between
+    professional, ethical and strategic judgment, and use experiments, among other methods, to understand how
+    people and organisations handle trade-offs between ethics and profitability.
   intro_2: >-
     I also give talks and workshops for businesses, and co-host Lederskap, NHH's podcast on leadership.
   cta_book: Book a talk
